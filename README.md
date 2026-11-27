@@ -1,2 +1,2 @@
 # comp-neuro-learning
-Self-paced studying of the Computational Neuroscience 
+Self-paced studying of Computational Neuroscience 
